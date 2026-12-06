@@ -4,7 +4,7 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 04 March 2026 - To: 03 December 2026
+From: 04 March 2026 - To: 04 December 2026
 
 Total Time: 55 hrs
 
